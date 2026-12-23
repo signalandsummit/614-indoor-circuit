@@ -1,4 +1,5 @@
 {
+  "name": "614-indoor-circuit",
   "private": true,
   "type": "module",
   "devDependencies": {
