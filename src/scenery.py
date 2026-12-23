@@ -206,8 +206,8 @@ def textures(S):
     S.mat('league', sign(768, 256, ink, [('LEAGUE RACING', .34, wht, .38)], accent=(40, 110, 220)), emis=.2)
     S.mat('talent', sign(768, 192, (232, 232, 226), [("DON'T DRINK AND DRIVE", .36, ink, .5)],
                          border=(200, 30, 36)), emis=.2)
-    S.mat('headline', sign(1024, 256, navy, [('RAINBOW RAIL RACEWAY', .36, wht, .42)], accent=(200, 30, 36)), emis=.22)
-    S.mat('series', sign(512, 384, ink, [('RR', .3, (255, 196, 40), .24), ('MONTHLY RACE', .13, wht, .52),
+    S.mat('headline', sign(1024, 256, navy, [('614 INDOOR CIRCUIT', .36, wht, .42)], accent=(200, 30, 36)), emis=.22)
+    S.mat('series', sign(512, 384, ink, [('614', .3, (255, 196, 40), .24), ('MONTHLY RACE', .13, wht, .52),
                                          ('SERIES', .13, wht, .7)], border=wht), emis=.2)
     rules = Image.fromarray(sign(512, 384, (240, 240, 236), [('FLAGS AND RULES', .1, ink, .1)], border=ink))
     d = ImageDraw.Draw(rules)

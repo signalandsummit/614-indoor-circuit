@@ -46,7 +46,7 @@ doc = {'asset': {'version': '2.0'}, 'extensionsUsed': ['KHR_materials_unlit'], '
        'textures': textures, 'images': images, 'samplers': [{'wrapS': 10497, 'wrapT': 10497}],
        'accessors': accessors, 'bufferViews': views, 'buffers': [{'byteLength': len(blob)}]}
 js = json.dumps(doc, separators=(',', ':')).encode(); js += b' ' * (-len(js) % 4)
-out = os.path.join(ROOT, 'model', 'rainbow_rail_raceway.glb')
+out = os.path.join(ROOT, 'model', '614_indoor_circuit.glb')
 with open(out, 'wb') as f:
     f.write(struct.pack('<III', 0x46546C67, 2, 28 + len(js) + len(blob)))
     f.write(struct.pack('<II', len(js), 0x4E4F534A) + js)

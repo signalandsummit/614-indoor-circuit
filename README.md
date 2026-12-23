@@ -1,8 +1,8 @@
-# Rainbow Rail Raceway
+# 614 Indoor Circuit
 
-A drivable two-level indoor electric kart track for Assetto Corsa, named for the colour-shifting light tubes along its rails. It was built as a practice tool: the layout comes first, and the building is there to make it feel like a real venue.
+A drivable Assetto Corsa model of a popular two-level indoor electric kart track in Columbus, Ohio, named for the city's 614 area code. It was built as a practice tool: the layout comes first, and the building is there to make it feel familiar.
 
-This is an unofficial, personal fan project. It is not affiliated with, made by or endorsed by any karting business. It is a **draft (v0.5)**: dimensions are estimates, not survey measurements.
+This is an unofficial, personal fan project. It is not affiliated with, made by or endorsed by the venue or any karting business. It is a **draft (v0.5)**: dimensions are estimates, not survey measurements.
 
 ![Overview of the track](screenshots/01-overview.jpg)
 
@@ -15,7 +15,7 @@ This is an unofficial, personal fan project. It is not affiliated with, made by 
 
 ## Install
 
-1. Download [`track/rainbow_rail_raceway_v0.5.zip`](track/rainbow_rail_raceway_v0.5.zip).
+1. Download [`track/614_indoor_circuit_v0.5.zip`](track/614_indoor_circuit_v0.5.zip).
 2. Drag the zip onto Content Manager and let it install (overwrite an older version).
 
 Made for Assetto Corsa with Content Manager and Custom Shaders Patch. No kart is included.
@@ -24,7 +24,7 @@ Made for Assetto Corsa with Content Manager and Custom Shaders Patch. No kart is
 
 Download [`viewer/index.html`](viewer/index.html) and open it in a current web browser. It is one self-contained file that works offline: orbit around the building, look straight down, or ride a lap.
 
-[`model/rainbow_rail_raceway.glb`](model/rainbow_rail_raceway.glb) is the same scene as a standard 3D model, for Blender or any glTF viewer.
+[`model/614_indoor_circuit.glb`](model/614_indoor_circuit.glb) is the same scene as a standard 3D model, for Blender or any glTF viewer.
 
 ## Screenshots
 
@@ -95,7 +95,7 @@ The script also places the start, pit, hot-lap and timing markers (`AC_*`), and 
 ```bash
 pip install -r requirements.txt
 python3 src/build_track.py      # track zip (unpacked copy in build/)
-python3 tools/export_glb.py     # model/rainbow_rail_raceway.glb
+python3 tools/export_glb.py     # model/614_indoor_circuit.glb
 npm install
 python3 tools/build_viewer.py   # viewer/index.html
 python3 tools/render_screenshots.py   # screenshots/ (needs Google Chrome)

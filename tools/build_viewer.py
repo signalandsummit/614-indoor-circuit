@@ -7,7 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 p = lambda *a: os.path.join(ROOT, *a)
 app = subprocess.run(['npx', 'esbuild', p('viewer', 'app.js'), '--bundle', '--minify', '--format=iife', '--legal-comments=inline'],
                      cwd=ROOT, check=True, capture_output=True, text=True).stdout
-glb = open(p('model', 'rainbow_rail_raceway.glb'), 'rb').read()
+glb = open(p('model', '614_indoor_circuit.glb'), 'rb').read()
 D = np.loadtxt(p('data', 'centreline.csv'), delimiter=',', skiprows=1)
 line = json.dumps(np.round(D[:, :3], 3).tolist(), separators=(',', ':'))
 html = open(p('viewer', 'template.html'), encoding='utf-8').read()

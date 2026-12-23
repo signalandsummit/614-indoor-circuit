@@ -129,7 +129,7 @@ dummy('AC_HOTLAP_START_0',idx_at(L-30),0,0.8)
 dummy('AC_TIME_0_L',0,wl[0],0.5); dummy('AC_TIME_0_R',0,-wr[0],0.5)
 
 # ---- files
-NAME='rainbow_rail_raceway'
+NAME='614_indoor_circuit'
 OUT_DIR=os.path.join(ROOT,'build')
 root=os.path.join(OUT_DIR,'content','tracks',NAME)
 shutil.rmtree(OUT_DIR,ignore_errors=True)
@@ -185,12 +185,12 @@ MAX_SIZE=1600
 ''')
 drawtrack((355,200),10,(0,0,0,0),7).save(root+'/ui/outline.png')
 pv=drawtrack((355,200),16,(24,26,32,255),9,True); d=ImageDraw.Draw(pv)
-d.text((6,4),'Rainbow Rail Raceway - draft 0.5',fill='white'); pv.save(root+'/ui/preview.png')
-json.dump({"name":"Rainbow Rail Raceway - draft 0.5","description":"Rough unofficial practice layout for a two-level indoor kart circuit. Dimensions are estimates. Road, ramps, upper deck, barriers, building interior, pit area, stairs and footbridge.",
+d.text((6,4),'614 Indoor Circuit - draft 0.5',fill='white'); pv.save(root+'/ui/preview.png')
+json.dump({"name":"614 Indoor Circuit - draft 0.5","description":"Rough unofficial practice layout for a two-level indoor kart circuit. Dimensions are estimates. Road, ramps, upper deck, barriers, building interior, pit area, stairs and footbridge.",
   "tags":["karting","indoor","circuit","draft"],"geotags":[],"country":"United States","city":"",
   "length":str(int(round(L))),"width":str(int(W)),"pitboxes":"8","run":"","author":"","version":"0.5"},
   open(root+'/ui/ui_track.json','w'),indent=2)
-zp=os.path.join(ROOT,'track','rainbow_rail_raceway_v0.5.zip')
+zp=os.path.join(ROOT,'track','614_indoor_circuit_v0.5.zip')
 with zipfile.ZipFile(zp,'w',zipfile.ZIP_DEFLATED) as zf:
     for dp,_,fs in os.walk(OUT_DIR):
         for f in sorted(fs):
