@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rainbow Rail Raceway - 3D viewer</title>
+<meta name="claude:search" content="A 3D viewer of Rainbow Rail Raceway, a model of a two-level indoor kart track. Orbit around the building, look straight down, or ride a lap at full, half or quarter speed.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1c1e24; color: #f2f3f5;
+    font: 14px/1.3 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+  .bar { position: fixed; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center;
+    left: 12px; right: 12px; }
+  .bar[hidden] { display: none; }
+  #top { top: calc(12px + env(safe-area-inset-top)); }
+  #ridebar { bottom: calc(16px + env(safe-area-inset-bottom)); }
+  button, select { font: inherit; color: inherit; background: rgba(20, 22, 28, .82); border: 1px solid #555a66;
+    border-radius: 8px; padding: 9px 14px; }
+  button[aria-pressed="true"] { background: #c82024; border-color: #c82024; }
+  #speed { min-width: 68px; padding: 9px 14px; background: rgba(20, 22, 28, .82); border-radius: 8px;
+    text-align: center; font-variant-numeric: tabular-nums; }
+  #loading { position: fixed; inset: 45% 16px auto; text-align: center; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div class="bar" id="top">
+  <button data-mode="orbit" aria-pressed="true">Orbit</button>
+  <button data-mode="top" aria-pressed="false">Top view</button>
+  <button data-mode="ride" aria-pressed="false">Ride a lap</button>
+</div>
+<div class="bar" id="ridebar" hidden>
+  <button id="pause">Pause</button>
+  <select id="rate" aria-label="Playback speed">
+    <option value="0.25">Quarter speed</option>
+    <option value="0.5">Half speed</option>
+    <option value="1" selected>Full speed</option>
+  </select>
+  <span id="speed"></span>
+</div>
+<div id="loading">Loading the track…</div>
+<script type="application/octet-stream" id="model">__MODEL__</script>
+<script type="application/json" id="line">__LINE__</script>
+<script>__APP__</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+numpy
+pillow
+opencv-python-headless
+playwright  # only for tools/render_screenshots.py
